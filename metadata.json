@@ -1,0 +1,7 @@
+{
+  "name": "AI English Tutor",
+  "description": "An immersive English learning platform with voice recognition, text-to-speech, and personalized lessons based on uploaded documents.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
